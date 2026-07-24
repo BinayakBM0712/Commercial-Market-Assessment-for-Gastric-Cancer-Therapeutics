@@ -1,0 +1,9 @@
+Brand_Name,Molecule,Manufacturer,Launch_Year_India,Line_Of_Therapy,Biomarker_Target,List_Price_INR_Per_Cycle,Cycles_Per_Year,Patent_Status,Is_Biosimilar
+Herceptin / Ogivri,Trastuzumab,Roche / Biocon,2012,1L HER2+,HER2 Positive (IHC 3+ / FISH+),45000,18,Off-Patent / Biosimilar,1.0
+Opdivo,Nivolumab,BMS,2019,1L / 2L IO,PD-L1 CPS >= 5,145000,12,Patented,0.0
+Keytruda,Pembrolizumab,MSD,2018,1L / 2L IO,MSI-H / dMMR / PD-L1,210000,12,Patented,0.0
+Cyramza,Ramucirumab,Eli Lilly,2020,2L Monotherapy/Combo,VEGFR2,125000,14,Patented,0.0
+XELOX / EOX Standard,Capecitabine + Oxaliplatin,Generic Multiple,2005,1L Chemo,All / Biomarker Negative,12000,8,Generic,0.0
+FLOT Regimen,5-FU + Docetaxel + Oxaliplatin,Generic Multiple,2014,Perioperative / 1L,22000,6,Generic,0,
+Vyloy (Pipeline Benchmark),Zolbetuximab,Astellas / Target Launch,2025,1L Target CLDN18.2,185000,12,Patented / Novel,0,
+NovaGast-CLDN (Our Asset),NovaGastinib (CLDN18.2/HER2),Our Pharma Client,2025,1L Targeted Combination,160000,12,Patented Lead Asset,0,

@@ -1,0 +1,33 @@
+Year,Brand_Name,Molecule,Manufacturer,Annual_Revenue_INR_Crores,Annual_Revenue_USD_Millions,Treated_Patient_Volume
+2021,Herceptin / Ogivri,Trastuzumab,Roche / Biocon,34.58,4.14,426
+2022,Herceptin / Ogivri,Trastuzumab,Roche / Biocon,38.55,4.62,475
+2023,Herceptin / Ogivri,Trastuzumab,Roche / Biocon,46.26,5.54,571
+2024,Herceptin / Ogivri,Trastuzumab,Roche / Biocon,51.33,6.15,633
+2021,Opdivo,Nivolumab,BMS,28.27,3.39,162
+2022,Opdivo,Nivolumab,BMS,32.89,3.94,189
+2023,Opdivo,Nivolumab,BMS,32.78,3.93,188
+2024,Opdivo,Nivolumab,BMS,38.37,4.6,220
+2021,Keytruda,Pembrolizumab,MSD,106.61,12.77,423
+2022,Keytruda,Pembrolizumab,MSD,122.14,14.63,484
+2023,Keytruda,Pembrolizumab,MSD,119.62,14.33,474
+2024,Keytruda,Pembrolizumab,MSD,167.87,20.1,666
+2021,Cyramza,Ramucirumab,Eli Lilly,60.62,7.26,346
+2022,Cyramza,Ramucirumab,Eli Lilly,69.4,8.31,396
+2023,Cyramza,Ramucirumab,Eli Lilly,70.8,8.48,404
+2024,Cyramza,Ramucirumab,Eli Lilly,70.04,8.39,400
+2021,XELOX / EOX Standard,Capecitabine + Oxaliplatin,Generic Multiple,84.54,10.12,8806
+2022,XELOX / EOX Standard,Capecitabine + Oxaliplatin,Generic Multiple,92.92,11.13,9679
+2023,XELOX / EOX Standard,Capecitabine + Oxaliplatin,Generic Multiple,100.74,12.06,10493
+2024,XELOX / EOX Standard,Capecitabine + Oxaliplatin,Generic Multiple,102.48,12.27,10675
+2021,FLOT Regimen,5-FU + Docetaxel + Oxaliplatin,Generic Multiple,47.17,5.65,0
+2022,FLOT Regimen,5-FU + Docetaxel + Oxaliplatin,Generic Multiple,54.72,6.55,0
+2023,FLOT Regimen,5-FU + Docetaxel + Oxaliplatin,Generic Multiple,51.79,6.2,0
+2024,FLOT Regimen,5-FU + Docetaxel + Oxaliplatin,Generic Multiple,61.65,7.38,0
+2021,Vyloy (Pipeline Benchmark),Zolbetuximab,Astellas / Target Launch,30.63,3.67,0
+2022,Vyloy (Pipeline Benchmark),Zolbetuximab,Astellas / Target Launch,32.86,3.94,0
+2023,Vyloy (Pipeline Benchmark),Zolbetuximab,Astellas / Target Launch,42.38,5.08,0
+2024,Vyloy (Pipeline Benchmark),Zolbetuximab,Astellas / Target Launch,36.38,4.36,0
+2021,NovaGast-CLDN (Our Asset),NovaGastinib (CLDN18.2/HER2),Our Pharma Client,0.0,0.0,0
+2022,NovaGast-CLDN (Our Asset),NovaGastinib (CLDN18.2/HER2),Our Pharma Client,0.0,0.0,0
+2023,NovaGast-CLDN (Our Asset),NovaGastinib (CLDN18.2/HER2),Our Pharma Client,0.0,0.0,0
+2024,NovaGast-CLDN (Our Asset),NovaGastinib (CLDN18.2/HER2),Our Pharma Client,0.0,0.0,0

@@ -1,0 +1,151 @@
+Hospital_ID,Hospital_Name,Region,Hospital_Type,Tier,Bed_Capacity,Medical_Oncologists_Count,Annual_Gastric_Cancer_Patients,CGHS_Empanelled,PMJAY_Empanelled,InHouse_IHC_Biomarker_Lab,InHouse_NGS_Testing,Avg_Monthly_Oncology_Bed_Occupancy_Pct
+HOSP_IN_1001,North Regional Medical Hub 1 (Multi-Specialty),North,Multi-Specialty Private Tertiary,Tier 3 Distal,186,9,218,1,1,1,0,76.7
+HOSP_IN_1002,North Regional Medical Hub 2 (Comprehensive),North,Comprehensive Cancer Center (CCC),Tier 2 Regional,388,3,117,0,1,1,0,75.9
+HOSP_IN_1003,North Regional Medical Hub 3 (Multi-Specialty),North,Multi-Specialty Private Tertiary,Tier 1 Metro,624,35,849,1,0,1,1,81.4
+HOSP_IN_1004,North Regional Medical Hub 4 (Multi-Specialty),North,Multi-Specialty Private Tertiary,Tier 1 Metro,796,28,316,1,0,1,1,68.4
+HOSP_IN_1005,North Regional Medical Hub 5 (Comprehensive),North,Comprehensive Cancer Center (CCC),Tier 1 Metro,1105,14,577,1,1,0,1,85.2
+HOSP_IN_1006,North Regional Medical Hub 6 (Multi-Specialty),North,Multi-Specialty Private Tertiary,Tier 2 Regional,185,5,83,1,1,1,0,92.1
+HOSP_IN_1007,North Regional Medical Hub 7 (Government),North,Government Medical College & Hospital,Tier 1 Metro,1166,28,869,0,0,1,0,83.8
+HOSP_IN_1008,North Regional Medical Hub 8 (Multi-Specialty),North,Multi-Specialty Private Tertiary,Tier 1 Metro,214,32,670,0,1,1,0,86.4
+HOSP_IN_1009,North Regional Medical Hub 9 (Government),North,Government Medical College & Hospital,Tier 2 Regional,340,11,70,0,0,1,1,77.6
+HOSP_IN_1010,North Regional Medical Hub 10 (Government),North,Government Medical College & Hospital,Tier 2 Regional,251,9,243,0,1,1,0,87.8
+HOSP_IN_1011,North Regional Medical Hub 11 (Multi-Specialty),North,Multi-Specialty Private Tertiary,Tier 2 Regional,438,10,236,1,1,1,1,84.5
+HOSP_IN_1012,North Regional Medical Hub 12 (Multi-Specialty),North,Multi-Specialty Private Tertiary,Tier 2 Regional,301,6,180,1,1,1,0,83.6
+HOSP_IN_1013,North Regional Medical Hub 13 (Government),North,Government Medical College & Hospital,Tier 3 Distal,249,10,163,1,1,1,0,76.4
+HOSP_IN_1014,North Regional Medical Hub 14 (Comprehensive),North,Comprehensive Cancer Center (CCC),Tier 1 Metro,339,40,534,1,0,1,0,68.2
+HOSP_IN_1015,North Regional Medical Hub 15 (Multi-Specialty),North,Multi-Specialty Private Tertiary,Tier 1 Metro,833,31,523,1,0,1,1,74.6
+HOSP_IN_1016,North Regional Medical Hub 16 (Comprehensive),North,Comprehensive Cancer Center (CCC),Tier 2 Regional,466,2,130,1,1,0,0,69.3
+HOSP_IN_1017,North Regional Medical Hub 17 (Multi-Specialty),North,Multi-Specialty Private Tertiary,Tier 3 Distal,482,3,82,1,0,1,0,87.8
+HOSP_IN_1018,North Regional Medical Hub 18 (Comprehensive),North,Comprehensive Cancer Center (CCC),Tier 2 Regional,359,6,145,0,1,0,0,71.9
+HOSP_IN_1019,North Regional Medical Hub 19 (Multi-Specialty),North,Multi-Specialty Private Tertiary,Tier 2 Regional,338,5,216,1,1,0,0,70.5
+HOSP_IN_1020,North Regional Medical Hub 20 (Regional),North,Regional Cancer Center (RCC),Tier 2 Regional,207,8,111,0,1,0,0,82.1
+HOSP_IN_1021,North Regional Medical Hub 21 (Government),North,Government Medical College & Hospital,Tier 1 Metro,293,33,773,1,0,1,1,91.3
+HOSP_IN_1022,North Regional Medical Hub 22 (Regional),North,Regional Cancer Center (RCC),Tier 2 Regional,88,10,128,0,1,0,0,91.1
+HOSP_IN_1023,North Regional Medical Hub 23 (Regional),North,Regional Cancer Center (RCC),Tier 2 Regional,192,9,193,0,1,1,1,85.3
+HOSP_IN_1024,North Regional Medical Hub 24 (Comprehensive),North,Comprehensive Cancer Center (CCC),Tier 1 Metro,487,9,312,1,1,1,1,76.5
+HOSP_IN_1025,North Regional Medical Hub 25 (Government),North,Government Medical College & Hospital,Tier 2 Regional,214,4,174,1,1,0,0,74.5
+HOSP_IN_1026,North Regional Medical Hub 26 (Multi-Specialty),North,Multi-Specialty Private Tertiary,Tier 3 Distal,130,7,37,1,1,0,0,80.8
+HOSP_IN_1027,North Regional Medical Hub 27 (Comprehensive),North,Comprehensive Cancer Center (CCC),Tier 2 Regional,226,5,64,0,1,0,0,75.3
+HOSP_IN_1028,North Regional Medical Hub 28 (Regional),North,Regional Cancer Center (RCC),Tier 2 Regional,459,10,66,0,1,0,0,90.2
+HOSP_IN_1029,North Regional Medical Hub 29 (Multi-Specialty),North,Multi-Specialty Private Tertiary,Tier 1 Metro,277,25,942,1,0,0,1,73.4
+HOSP_IN_1030,North Regional Medical Hub 30 (Government),North,Government Medical College & Hospital,Tier 1 Metro,304,9,934,0,1,1,1,75.7
+HOSP_IN_1031,South Regional Medical Hub 1 (Multi-Specialty),South,Multi-Specialty Private Tertiary,Tier 1 Metro,557,20,655,1,0,1,1,78.3
+HOSP_IN_1032,South Regional Medical Hub 2 (Comprehensive),South,Comprehensive Cancer Center (CCC),Tier 3 Distal,222,3,95,1,1,1,0,93.5
+HOSP_IN_1033,South Regional Medical Hub 3 (Government),South,Government Medical College & Hospital,Tier 3 Distal,384,5,199,0,1,1,0,88.0
+HOSP_IN_1034,South Regional Medical Hub 4 (Comprehensive),South,Comprehensive Cancer Center (CCC),Tier 2 Regional,275,7,138,1,1,0,1,71.5
+HOSP_IN_1035,South Regional Medical Hub 5 (Regional),South,Regional Cancer Center (RCC),Tier 2 Regional,185,4,174,1,1,0,0,72.8
+HOSP_IN_1036,South Regional Medical Hub 6 (Comprehensive),South,Comprehensive Cancer Center (CCC),Tier 1 Metro,1162,8,207,0,0,1,1,72.8
+HOSP_IN_1037,South Regional Medical Hub 7 (Regional),South,Regional Cancer Center (RCC),Tier 2 Regional,464,8,221,1,1,1,0,77.3
+HOSP_IN_1038,South Regional Medical Hub 8 (Government),South,Government Medical College & Hospital,Tier 1 Metro,1158,37,899,0,1,1,0,89.0
+HOSP_IN_1039,South Regional Medical Hub 9 (Multi-Specialty),South,Multi-Specialty Private Tertiary,Tier 1 Metro,506,30,911,1,0,1,1,84.3
+HOSP_IN_1040,South Regional Medical Hub 10 (Multi-Specialty),South,Multi-Specialty Private Tertiary,Tier 3 Distal,404,5,45,1,1,1,0,92.4
+HOSP_IN_1041,South Regional Medical Hub 11 (Multi-Specialty),South,Multi-Specialty Private Tertiary,Tier 1 Metro,529,40,840,0,0,1,1,73.4
+HOSP_IN_1042,South Regional Medical Hub 12 (Multi-Specialty),South,Multi-Specialty Private Tertiary,Tier 1 Metro,648,42,876,1,1,1,1,89.2
+HOSP_IN_1043,South Regional Medical Hub 13 (Multi-Specialty),South,Multi-Specialty Private Tertiary,Tier 1 Metro,562,43,878,0,1,1,0,89.0
+HOSP_IN_1044,South Regional Medical Hub 14 (Regional),South,Regional Cancer Center (RCC),Tier 2 Regional,115,3,125,1,0,0,0,87.5
+HOSP_IN_1045,South Regional Medical Hub 15 (Government),South,Government Medical College & Hospital,Tier 1 Metro,211,27,878,1,0,1,1,91.5
+HOSP_IN_1046,South Regional Medical Hub 16 (Comprehensive),South,Comprehensive Cancer Center (CCC),Tier 1 Metro,867,38,533,1,0,1,1,83.7
+HOSP_IN_1047,South Regional Medical Hub 17 (Multi-Specialty),South,Multi-Specialty Private Tertiary,Tier 1 Metro,718,21,372,1,0,1,1,93.2
+HOSP_IN_1048,South Regional Medical Hub 18 (Government),South,Government Medical College & Hospital,Tier 2 Regional,480,7,36,1,1,1,0,71.8
+HOSP_IN_1049,South Regional Medical Hub 19 (Multi-Specialty),South,Multi-Specialty Private Tertiary,Tier 1 Metro,649,24,660,0,0,1,1,80.5
+HOSP_IN_1050,South Regional Medical Hub 20 (Multi-Specialty),South,Multi-Specialty Private Tertiary,Tier 2 Regional,281,11,48,1,1,1,0,69.5
+HOSP_IN_1051,South Regional Medical Hub 21 (Comprehensive),South,Comprehensive Cancer Center (CCC),Tier 1 Metro,1174,10,497,0,1,1,0,73.8
+HOSP_IN_1052,South Regional Medical Hub 22 (Regional),South,Regional Cancer Center (RCC),Tier 2 Regional,123,6,109,1,0,1,0,93.2
+HOSP_IN_1053,South Regional Medical Hub 23 (Multi-Specialty),South,Multi-Specialty Private Tertiary,Tier 2 Regional,93,2,146,1,1,0,0,92.9
+HOSP_IN_1054,South Regional Medical Hub 24 (Comprehensive),South,Comprehensive Cancer Center (CCC),Tier 1 Metro,817,15,271,1,0,1,1,70.0
+HOSP_IN_1055,South Regional Medical Hub 25 (Regional),South,Regional Cancer Center (RCC),Tier 2 Regional,271,7,220,1,1,0,0,72.2
+HOSP_IN_1056,South Regional Medical Hub 26 (Regional),South,Regional Cancer Center (RCC),Tier 2 Regional,332,7,111,1,1,0,1,90.8
+HOSP_IN_1057,South Regional Medical Hub 27 (Multi-Specialty),South,Multi-Specialty Private Tertiary,Tier 1 Metro,1165,40,523,0,0,1,1,77.9
+HOSP_IN_1058,South Regional Medical Hub 28 (Regional),South,Regional Cancer Center (RCC),Tier 2 Regional,362,2,234,1,1,1,1,70.0
+HOSP_IN_1059,South Regional Medical Hub 29 (Government),South,Government Medical College & Hospital,Tier 2 Regional,212,7,32,1,1,0,0,74.4
+HOSP_IN_1060,South Regional Medical Hub 30 (Multi-Specialty),South,Multi-Specialty Private Tertiary,Tier 1 Metro,200,20,921,1,0,1,1,71.0
+HOSP_IN_1061,South Regional Medical Hub 31 (Government),South,Government Medical College & Hospital,Tier 2 Regional,197,4,152,1,1,0,1,88.6
+HOSP_IN_1062,South Regional Medical Hub 32 (Multi-Specialty),South,Multi-Specialty Private Tertiary,Tier 1 Metro,1068,22,378,1,0,1,1,68.4
+HOSP_IN_1063,South Regional Medical Hub 33 (Multi-Specialty),South,Multi-Specialty Private Tertiary,Tier 2 Regional,365,4,220,0,1,1,0,75.7
+HOSP_IN_1064,South Regional Medical Hub 34 (Multi-Specialty),South,Multi-Specialty Private Tertiary,Tier 2 Regional,364,5,167,0,1,1,0,93.5
+HOSP_IN_1065,South Regional Medical Hub 35 (Multi-Specialty),South,Multi-Specialty Private Tertiary,Tier 1 Metro,192,18,260,1,1,1,1,84.7
+HOSP_IN_1066,East Regional Medical Hub 1 (Comprehensive),East,Comprehensive Cancer Center (CCC),Tier 1 Metro,816,36,821,1,1,1,1,75.2
+HOSP_IN_1067,East Regional Medical Hub 2 (Comprehensive),East,Comprehensive Cancer Center (CCC),Tier 1 Metro,794,19,495,0,1,1,1,70.4
+HOSP_IN_1068,East Regional Medical Hub 3 (Multi-Specialty),East,Multi-Specialty Private Tertiary,Tier 2 Regional,135,2,55,0,1,0,0,82.0
+HOSP_IN_1069,East Regional Medical Hub 4 (Regional),East,Regional Cancer Center (RCC),Tier 2 Regional,93,11,57,1,1,0,1,74.6
+HOSP_IN_1070,East Regional Medical Hub 5 (Government),East,Government Medical College & Hospital,Tier 3 Distal,317,3,67,1,1,1,0,68.5
+HOSP_IN_1071,East Regional Medical Hub 6 (Multi-Specialty),East,Multi-Specialty Private Tertiary,Tier 1 Metro,275,32,294,1,0,1,1,80.5
+HOSP_IN_1072,East Regional Medical Hub 7 (Multi-Specialty),East,Multi-Specialty Private Tertiary,Tier 2 Regional,190,9,197,1,1,1,0,84.8
+HOSP_IN_1073,East Regional Medical Hub 8 (Multi-Specialty),East,Multi-Specialty Private Tertiary,Tier 1 Metro,1026,13,890,0,1,1,1,80.7
+HOSP_IN_1074,East Regional Medical Hub 9 (Regional),East,Regional Cancer Center (RCC),Tier 2 Regional,397,9,84,0,1,1,0,93.9
+HOSP_IN_1075,East Regional Medical Hub 10 (Regional),East,Regional Cancer Center (RCC),Tier 2 Regional,299,5,108,0,1,1,0,92.2
+HOSP_IN_1076,East Regional Medical Hub 11 (Multi-Specialty),East,Multi-Specialty Private Tertiary,Tier 2 Regional,252,6,99,0,1,1,0,81.8
+HOSP_IN_1077,East Regional Medical Hub 12 (Government),East,Government Medical College & Hospital,Tier 2 Regional,117,6,155,1,1,0,1,76.8
+HOSP_IN_1078,East Regional Medical Hub 13 (Comprehensive),East,Comprehensive Cancer Center (CCC),Tier 1 Metro,321,9,162,1,1,1,1,71.0
+HOSP_IN_1079,East Regional Medical Hub 14 (Multi-Specialty),East,Multi-Specialty Private Tertiary,Tier 2 Regional,498,2,98,0,0,1,0,92.4
+HOSP_IN_1080,East Regional Medical Hub 15 (Comprehensive),East,Comprehensive Cancer Center (CCC),Tier 1 Metro,1067,36,928,0,1,1,1,89.2
+HOSP_IN_1081,East Regional Medical Hub 16 (Government),East,Government Medical College & Hospital,Tier 2 Regional,211,10,71,1,1,1,0,80.0
+HOSP_IN_1082,East Regional Medical Hub 17 (Multi-Specialty),East,Multi-Specialty Private Tertiary,Tier 2 Regional,222,2,182,1,1,0,1,74.0
+HOSP_IN_1083,East Regional Medical Hub 18 (Multi-Specialty),East,Multi-Specialty Private Tertiary,Tier 1 Metro,728,14,328,1,1,1,1,81.9
+HOSP_IN_1084,East Regional Medical Hub 19 (Regional),East,Regional Cancer Center (RCC),Tier 2 Regional,499,7,214,1,1,0,1,82.8
+HOSP_IN_1085,East Regional Medical Hub 20 (Government),East,Government Medical College & Hospital,Tier 3 Distal,432,7,67,1,1,1,0,81.1
+HOSP_IN_1086,East Regional Medical Hub 21 (Multi-Specialty),East,Multi-Specialty Private Tertiary,Tier 1 Metro,473,19,834,0,0,1,1,74.5
+HOSP_IN_1087,East Regional Medical Hub 22 (Multi-Specialty),East,Multi-Specialty Private Tertiary,Tier 1 Metro,1021,13,861,1,1,1,0,71.6
+HOSP_IN_1088,East Regional Medical Hub 23 (Comprehensive),East,Comprehensive Cancer Center (CCC),Tier 1 Metro,977,19,505,0,0,1,1,88.1
+HOSP_IN_1089,East Regional Medical Hub 24 (Multi-Specialty),East,Multi-Specialty Private Tertiary,Tier 1 Metro,200,36,611,0,0,1,1,93.6
+HOSP_IN_1090,East Regional Medical Hub 25 (Government),East,Government Medical College & Hospital,Tier 1 Metro,974,8,716,1,0,1,1,73.3
+HOSP_IN_1091,East Regional Medical Hub 26 (Government),East,Government Medical College & Hospital,Tier 2 Regional,370,5,54,0,0,1,0,91.9
+HOSP_IN_1092,East Regional Medical Hub 27 (Multi-Specialty),East,Multi-Specialty Private Tertiary,Tier 1 Metro,912,31,174,1,0,0,1,83.1
+HOSP_IN_1093,East Regional Medical Hub 28 (Multi-Specialty),East,Multi-Specialty Private Tertiary,Tier 1 Metro,1116,24,233,1,0,1,1,72.8
+HOSP_IN_1094,East Regional Medical Hub 29 (Multi-Specialty),East,Multi-Specialty Private Tertiary,Tier 1 Metro,1139,30,584,1,0,1,1,69.0
+HOSP_IN_1095,East Regional Medical Hub 30 (Multi-Specialty),East,Multi-Specialty Private Tertiary,Tier 2 Regional,97,2,107,0,1,0,0,80.9
+HOSP_IN_1096,West Regional Medical Hub 1 (Government),West,Government Medical College & Hospital,Tier 1 Metro,1074,10,949,1,0,1,0,93.5
+HOSP_IN_1097,West Regional Medical Hub 2 (Government),West,Government Medical College & Hospital,Tier 3 Distal,87,2,86,1,1,0,1,70.7
+HOSP_IN_1098,West Regional Medical Hub 3 (Government),West,Government Medical College & Hospital,Tier 1 Metro,1156,15,567,0,0,1,0,93.0
+HOSP_IN_1099,West Regional Medical Hub 4 (Regional),West,Regional Cancer Center (RCC),Tier 2 Regional,261,6,171,1,0,1,1,73.4
+HOSP_IN_1100,West Regional Medical Hub 5 (Comprehensive),West,Comprehensive Cancer Center (CCC),Tier 1 Metro,849,25,663,0,0,1,0,77.4
+HOSP_IN_1101,West Regional Medical Hub 6 (Comprehensive),West,Comprehensive Cancer Center (CCC),Tier 2 Regional,372,7,166,1,1,0,0,71.6
+HOSP_IN_1102,West Regional Medical Hub 7 (Regional),West,Regional Cancer Center (RCC),Tier 2 Regional,199,8,157,1,1,0,0,86.2
+HOSP_IN_1103,West Regional Medical Hub 8 (Multi-Specialty),West,Multi-Specialty Private Tertiary,Tier 1 Metro,643,11,815,1,1,1,1,91.8
+HOSP_IN_1104,West Regional Medical Hub 9 (Comprehensive),West,Comprehensive Cancer Center (CCC),Tier 2 Regional,113,2,194,1,1,1,1,71.6
+HOSP_IN_1105,West Regional Medical Hub 10 (Regional),West,Regional Cancer Center (RCC),Tier 2 Regional,213,9,127,1,1,1,0,78.9
+HOSP_IN_1106,West Regional Medical Hub 11 (Multi-Specialty),West,Multi-Specialty Private Tertiary,Tier 2 Regional,143,3,83,0,1,0,0,78.1
+HOSP_IN_1107,West Regional Medical Hub 12 (Multi-Specialty),West,Multi-Specialty Private Tertiary,Tier 1 Metro,336,42,459,1,0,0,1,73.6
+HOSP_IN_1108,West Regional Medical Hub 13 (Comprehensive),West,Comprehensive Cancer Center (CCC),Tier 1 Metro,1107,41,350,0,1,1,1,80.9
+HOSP_IN_1109,West Regional Medical Hub 14 (Government),West,Government Medical College & Hospital,Tier 1 Metro,280,44,257,1,1,1,1,70.4
+HOSP_IN_1110,West Regional Medical Hub 15 (Regional),West,Regional Cancer Center (RCC),Tier 2 Regional,96,11,86,1,1,0,0,87.0
+HOSP_IN_1111,West Regional Medical Hub 16 (Government),West,Government Medical College & Hospital,Tier 2 Regional,453,7,229,1,1,1,0,92.5
+HOSP_IN_1112,West Regional Medical Hub 17 (Comprehensive),West,Comprehensive Cancer Center (CCC),Tier 2 Regional,278,2,180,1,1,1,1,87.0
+HOSP_IN_1113,West Regional Medical Hub 18 (Comprehensive),West,Comprehensive Cancer Center (CCC),Tier 1 Metro,976,30,626,1,0,1,1,89.6
+HOSP_IN_1114,West Regional Medical Hub 19 (Comprehensive),West,Comprehensive Cancer Center (CCC),Tier 2 Regional,187,3,160,1,1,0,1,76.2
+HOSP_IN_1115,West Regional Medical Hub 20 (Multi-Specialty),West,Multi-Specialty Private Tertiary,Tier 2 Regional,488,3,190,0,1,1,1,90.6
+HOSP_IN_1116,West Regional Medical Hub 21 (Comprehensive),West,Comprehensive Cancer Center (CCC),Tier 3 Distal,220,3,189,0,1,1,1,70.3
+HOSP_IN_1117,West Regional Medical Hub 22 (Comprehensive),West,Comprehensive Cancer Center (CCC),Tier 1 Metro,421,17,508,1,0,1,1,75.7
+HOSP_IN_1118,West Regional Medical Hub 23 (Regional),West,Regional Cancer Center (RCC),Tier 2 Regional,225,6,182,1,0,1,1,78.2
+HOSP_IN_1119,West Regional Medical Hub 24 (Comprehensive),West,Comprehensive Cancer Center (CCC),Tier 3 Distal,372,6,200,1,0,0,0,91.5
+HOSP_IN_1120,West Regional Medical Hub 25 (Regional),West,Regional Cancer Center (RCC),Tier 2 Regional,278,5,33,1,0,0,0,81.3
+HOSP_IN_1121,West Regional Medical Hub 26 (Comprehensive),West,Comprehensive Cancer Center (CCC),Tier 1 Metro,367,10,923,0,0,1,1,83.5
+HOSP_IN_1122,West Regional Medical Hub 27 (Multi-Specialty),West,Multi-Specialty Private Tertiary,Tier 1 Metro,568,25,211,0,0,1,1,87.4
+HOSP_IN_1123,West Regional Medical Hub 28 (Comprehensive),West,Comprehensive Cancer Center (CCC),Tier 3 Distal,436,3,40,0,1,1,0,92.8
+HOSP_IN_1124,West Regional Medical Hub 29 (Regional),West,Regional Cancer Center (RCC),Tier 2 Regional,88,9,54,1,1,1,0,74.8
+HOSP_IN_1125,West Regional Medical Hub 30 (Government),West,Government Medical College & Hospital,Tier 1 Metro,603,44,465,1,0,0,1,91.0
+HOSP_IN_1126,West Regional Medical Hub 31 (Multi-Specialty),West,Multi-Specialty Private Tertiary,Tier 3 Distal,402,9,69,1,1,1,0,88.7
+HOSP_IN_1127,West Regional Medical Hub 32 (Government),West,Government Medical College & Hospital,Tier 3 Distal,138,10,42,0,1,0,0,87.6
+HOSP_IN_1128,West Regional Medical Hub 33 (Comprehensive),West,Comprehensive Cancer Center (CCC),Tier 3 Distal,393,10,60,0,1,1,0,72.2
+HOSP_IN_1129,West Regional Medical Hub 34 (Government),West,Government Medical College & Hospital,Tier 2 Regional,91,8,223,1,1,0,0,74.8
+HOSP_IN_1130,West Regional Medical Hub 35 (Multi-Specialty),West,Multi-Specialty Private Tertiary,Tier 2 Regional,242,7,240,0,1,0,0,84.4
+HOSP_IN_1131,Northeast Regional Medical Hub 1 (Regional),Northeast,Regional Cancer Center (RCC),Tier 2 Regional,357,5,177,1,1,1,0,69.8
+HOSP_IN_1132,Northeast Regional Medical Hub 2 (Multi-Specialty),Northeast,Multi-Specialty Private Tertiary,Tier 1 Metro,623,25,455,0,0,1,1,83.5
+HOSP_IN_1133,Northeast Regional Medical Hub 3 (Multi-Specialty),Northeast,Multi-Specialty Private Tertiary,Tier 1 Metro,1028,22,608,1,0,1,0,79.1
+HOSP_IN_1134,Northeast Regional Medical Hub 4 (Multi-Specialty),Northeast,Multi-Specialty Private Tertiary,Tier 1 Metro,1036,36,306,1,0,1,1,71.4
+HOSP_IN_1135,Northeast Regional Medical Hub 5 (Regional),Northeast,Regional Cancer Center (RCC),Tier 2 Regional,461,9,121,0,0,0,0,87.8
+HOSP_IN_1136,Northeast Regional Medical Hub 6 (Multi-Specialty),Northeast,Multi-Specialty Private Tertiary,Tier 1 Metro,719,22,311,1,1,1,1,90.5
+HOSP_IN_1137,Northeast Regional Medical Hub 7 (Multi-Specialty),Northeast,Multi-Specialty Private Tertiary,Tier 3 Distal,224,6,37,0,1,0,0,71.4
+HOSP_IN_1138,Northeast Regional Medical Hub 8 (Comprehensive),Northeast,Comprehensive Cancer Center (CCC),Tier 3 Distal,466,5,75,1,1,0,0,74.4
+HOSP_IN_1139,Northeast Regional Medical Hub 9 (Multi-Specialty),Northeast,Multi-Specialty Private Tertiary,Tier 1 Metro,1105,29,650,1,0,1,1,68.3
+HOSP_IN_1140,Northeast Regional Medical Hub 10 (Comprehensive),Northeast,Comprehensive Cancer Center (CCC),Tier 1 Metro,756,39,160,1,0,1,1,80.5
+HOSP_IN_1141,Northeast Regional Medical Hub 11 (Comprehensive),Northeast,Comprehensive Cancer Center (CCC),Tier 1 Metro,1038,39,612,1,0,1,1,68.3
+HOSP_IN_1142,Northeast Regional Medical Hub 12 (Multi-Specialty),Northeast,Multi-Specialty Private Tertiary,Tier 2 Regional,368,10,234,1,1,1,0,93.4
+HOSP_IN_1143,Northeast Regional Medical Hub 13 (Comprehensive),Northeast,Comprehensive Cancer Center (CCC),Tier 2 Regional,222,3,135,1,1,0,0,68.8
+HOSP_IN_1144,Northeast Regional Medical Hub 14 (Regional),Northeast,Regional Cancer Center (RCC),Tier 2 Regional,438,10,143,0,0,0,0,83.9
+HOSP_IN_1145,Northeast Regional Medical Hub 15 (Multi-Specialty),Northeast,Multi-Specialty Private Tertiary,Tier 2 Regional,287,5,163,0,1,0,0,87.0
+HOSP_IN_1146,Northeast Regional Medical Hub 16 (Comprehensive),Northeast,Comprehensive Cancer Center (CCC),Tier 1 Metro,236,19,686,0,1,0,1,72.7
+HOSP_IN_1147,Northeast Regional Medical Hub 17 (Government),Northeast,Government Medical College & Hospital,Tier 2 Regional,386,3,227,0,1,0,0,84.9
+HOSP_IN_1148,Northeast Regional Medical Hub 18 (Comprehensive),Northeast,Comprehensive Cancer Center (CCC),Tier 2 Regional,172,7,220,1,1,1,0,78.8
+HOSP_IN_1149,Northeast Regional Medical Hub 19 (Government),Northeast,Government Medical College & Hospital,Tier 2 Regional,299,5,217,1,0,0,0,86.9
+HOSP_IN_1150,Northeast Regional Medical Hub 20 (Multi-Specialty),Northeast,Multi-Specialty Private Tertiary,Tier 3 Distal,497,5,35,1,0,1,0,78.0

@@ -1,0 +1,159 @@
+// ============================================================================
+// Power BI DAX Measures Library: Gastric Cancer Commercial Assessment
+// Model Architecture: Star-Schema (Dim_Demographics, Dim_Therapies, Dim_Hospitals,
+//                      Fact_Epidemiology_Regional, Fact_Patient_Cohorts,
+//                      Fact_Competitor_Sales, Fact_Market_Sizing_Projections)
+// Author: Senior Healthcare Analytics Consultant (IQVIA Practice Lead)
+// ============================================================================
+
+// ----------------------------------------------------------------------------
+// 1. FINANCIAL & MARKET SIZING KPI MEASURES
+// ----------------------------------------------------------------------------
+
+[Total Addressable Market (TAM) INR Cr] = 
+SUM('fact_market_sizing_projections'[TAM_INR_Crores])
+
+[Total Addressable Market (TAM) USD M] = 
+SUM('fact_market_sizing_projections'[TAM_USD_Millions])
+
+[Serviceable Available Market (SAM) INR Cr] = 
+SUM('fact_market_sizing_projections'[SAM_INR_Crores])
+
+[Serviceable Available Market (SAM) USD M] = 
+SUM('fact_market_sizing_projections'[SAM_USD_Millions])
+
+[Serviceable Obtainable Market (SOM) Revenue INR Cr] = 
+SUM('fact_market_sizing_projections'[SOM_Revenue_INR_Crores])
+
+[Serviceable Obtainable Market (SOM) Revenue USD M] = 
+SUM('fact_market_sizing_projections'[SOM_Revenue_USD_Millions])
+
+[SOM Penetration Rate %] = 
+DIVIDE(
+    [Serviceable Obtainable Market (SOM) Revenue INR Cr],
+    [Serviceable Available Market (SAM) INR Cr],
+    0
+) * 100
+
+[Lead Asset Market Share in SAM %] = 
+AVERAGE('fact_market_sizing_projections'[Our_Market_Share_In_SAM_Pct])
+
+[TAM 5-Year CAGR %] = 
+VAR StartVal = CALCULATE([Total Addressable Market (TAM) INR Cr], 'fact_market_sizing_projections'[Year] = 2024)
+VAR EndVal = CALCULATE([Total Addressable Market (TAM) INR Cr], 'fact_market_sizing_projections'[Year] = 2030)
+VAR Years = 6
+RETURN
+IF(StartVal > 0, ((EndVal / StartVal) ^ (1 / Years) - 1) * 100, BLANK())
+
+[SOM Peak CAGR %] = 
+VAR StartVal = CALCULATE([Serviceable Obtainable Market (SOM) Revenue INR Cr], 'fact_market_sizing_projections'[Year] = 2025)
+VAR EndVal = CALCULATE([Serviceable Obtainable Market (SOM) Revenue INR Cr], 'fact_market_sizing_projections'[Year] = 2030)
+VAR Years = 5
+RETURN
+IF(StartVal > 0, ((EndVal / StartVal) ^ (1 / Years) - 1) * 100, BLANK())
+
+
+// ----------------------------------------------------------------------------
+// 2. COMPETITOR LANDSCAPE & PRICING MEASURES
+// ----------------------------------------------------------------------------
+
+[Total Competitor Market Revenue INR Cr] = 
+CALCULATE(
+    SUM('fact_competitor_sales'[Annual_Revenue_INR_Crores]),
+    'fact_competitor_sales'[Brand_Name] <> "NovaGast-CLDN (Our Asset)"
+)
+
+[Total Competitor Patient Volume] = 
+CALCULATE(
+    SUM('fact_competitor_sales'[Treated_Patient_Volume]),
+    'fact_competitor_sales'[Brand_Name] <> "NovaGast-CLDN (Our Asset)"
+)
+
+[Brand Revenue Market Share %] = 
+DIVIDE(
+    SUM('fact_competitor_sales'[Annual_Revenue_INR_Crores]),
+    [Total Competitor Market Revenue INR Cr],
+    0
+) * 100
+
+[Brand Patient Volume Share %] = 
+DIVIDE(
+    SUM('fact_competitor_sales'[Treated_Patient_Volume]),
+    [Total Competitor Patient Volume],
+    0
+) * 100
+
+[Average Annual Therapy Cost INR] = 
+AVERAGE('dim_therapies'[Annual_Therapy_Cost_INR])
+
+[Average Annual Therapy Cost USD] = 
+AVERAGE('dim_therapies'[Annual_Therapy_Cost_USD])
+
+[Pricing Premium Ratio vs Standard Chemo] = 
+VAR StandardCost = CALCULATE(MAX('dim_therapies'[Annual_Therapy_Cost_INR]), 'dim_therapies'[Brand_Name] = "XELOX / EOX Standard")
+VAR CurrentBrandCost = SELECTEDVALUE('dim_therapies'[Annual_Therapy_Cost_INR])
+RETURN
+DIVIDE(CurrentBrandCost, StandardCost, 1)
+
+
+// ----------------------------------------------------------------------------
+// 3. EPIDEMIOLOGY & PATIENT DEMOGRAPHIC MEASURES
+// ----------------------------------------------------------------------------
+
+[Total Incident Gastric Cancer Cases 2024] = 
+SUM('fact_epidemiology_regional'[Estimated_Annual_Cases_2024])
+
+[Average Male ASR per 100k] = 
+AVERAGE('fact_epidemiology_regional'[ASR_Incidence_Male_Per_100k])
+
+[Average Female ASR per 100k] = 
+AVERAGE('fact_epidemiology_regional'[ASR_Incidence_Female_Per_100k])
+
+[Total Cohort Patient Count] = 
+COUNT('fact_patient_cohorts'[Patient_ID])
+
+[Biomarker Targetable Patient Count] = 
+CALCULATE(
+    COUNT('fact_patient_cohorts'[Patient_ID]),
+    'fact_patient_cohorts'[Targetable_Biomarker_Flag] = 1
+)
+
+[Targetable Biomarker Prevalence %] = 
+DIVIDE([Biomarker Targetable Patient Count], [Total Cohort Patient Count], 0) * 100
+
+[CLDN18.2 High Positive %] = 
+DIVIDE(
+    CALCULATE(COUNT('fact_patient_cohorts'[Patient_ID]), 'fact_patient_cohorts'[CLDN18_2_Expression] = "High (>=75%)"),
+    [Total Cohort Patient Count],
+    0
+) * 100
+
+[Average Diagnostic Delay Months] = 
+AVERAGE('fact_patient_cohorts'[Diagnostic_Delay_Months])
+
+
+// ----------------------------------------------------------------------------
+// 4. HOSPITAL INFRASTRUCTURE & MARKET ACCESS MEASURES
+// ----------------------------------------------------------------------------
+
+[Total Oncology Hospital Accounts] = 
+COUNT('dim_hospitals'[Hospital_ID])
+
+[Total Hospital Bed Capacity] = 
+SUM('dim_hospitals'[Bed_Capacity])
+
+[Total Medical Oncologists Count] = 
+SUM('dim_hospitals'[Medical_Oncologists_Count])
+
+[Hospitals with InHouse IHC Lab Count] = 
+CALCULATE(COUNT('dim_hospitals'[Hospital_ID]), 'dim_hospitals'[InHouse_IHC_Biomarker_Lab] = 1)
+
+[IHC Diagnostic Lab Availability %] = 
+DIVIDE([Hospitals with InHouse IHC Lab Count], [Total Oncology Hospital Accounts], 0) * 100
+
+[PM-JAY Empanelled Hospital %] = 
+DIVIDE(
+    CALCULATE(COUNT('dim_hospitals'[Hospital_ID]), 'dim_hospitals'[PMJAY_Empanelled] = 1),
+    [Total Oncology Hospital Accounts],
+    0
+) * 100
